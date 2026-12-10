@@ -1,33 +1,17 @@
-# Legal pages
+# WhataBaby — site and policies
 
-The hosted terms and privacy policy for **WhataBaby** and **EagleVision
-ProSight**, which Google Play requires at a public URL.
+Serves <https://whatababy.dimitec.ca> on GitHub Pages.
 
-## These pages are generated, not written here
+`privacy.html` and `terms.html` are **generated**, not hand-written. They come
+from the app's own `LegalContent.kt` via `LegalPageGeneratorTest`, so the
+published policy cannot say anything different from the text a user agrees to
+inside the app. Do not edit them here — change the app and re-run:
 
-Every word comes from `LegalContent.kt` in the app, rendered by a test:
+    ./gradlew testWhatababyDebugUnitTest --tests "*LegalPageGeneratorTest*"
 
-```
-./gradlew testWhatababyDebugUnitTest testProsightDebugUnitTest \
-    --tests "*LegalPageGeneratorTest*"
-```
+`index.html` is the product home page, which Google's OAuth consent screen and
+Play both ask for. Its copy tracks `docs/PLAY-LISTING.md` in the app repo.
 
-Editing the HTML by hand is the one thing not to do. The point of generating
-it is that the published policy cannot say something the app does not: a clause
-edited in the app and forgotten here would leave users agreeing to one thing
-and reading another.
-
-The two products have separate pages because the text differs — ProSight's
-terms must not promise lullabies or call it a baby monitor.
-
-## URLs
-
-| | |
-|---|---|
-| WhataBaby privacy | `/whatababy/privacy.html` |
-| WhataBaby terms | `/whatababy/terms.html` |
-| ProSight privacy | `/eaglevision-prosight/privacy.html` |
-| ProSight terms | `/eaglevision-prosight/terms.html` |
-
-Public because Play requires an unauthenticated URL, and because a privacy
-policy nobody can read is not one. No credentials or product code here.
+EagleVision ProSight has its own repository, `eaglevision-prosight-legal`.
+GitHub Pages serves one custom domain per repository, so two products sharing
+one repository means one of them lives under the other's hostname.
