@@ -1,0 +1,41 @@
+# WhataBaby: Video Baby Monitor
+
+> WhataBaby is a free Android app (8.0 or later) that turns an RTSP or ONVIF IP camera the parent already owns into a video baby monitor on their phone. Live video and sound, two-way talk, lullabies and white noise through the camera speaker, and motion alerts, with no ads. It is made by Dimitec Technologies Inc., Canada.
+
+Who it is for: parents who already have an IP camera (Hikvision, Dahua, Reolink, Amcrest, Foscam and similar) and want to use it as a baby monitor instead of buying a dedicated monitor or leaving a second phone in the nursery.
+
+Key facts:
+
+- Price: free, no ads. Live video and sound, two-way talk, lullabies and white noise, motion alerts with history, PTZ or pinch zoom, HD/SD toggle, night view and a dimmed screen are all free. Optional WhataBaby Plus subscription adds split screen, quad view (up to 4 cameras), photos, recording (video only, no sound), sound detection in decibels with a minimum duration, and baby/person detection. Prices are shown in local currency; cancel in Google Play.
+- Cameras: any camera with RTSP or ONVIF. Built-in settings for 41 brands, including Hikvision, Dahua, Reolink, Amcrest, Foscam, Annke, Lorex, Swann, Uniview, EZVIZ, Imou and TP-Link VIGI. Tapo, Wyze, Eufy and Aqara work only on some models or after RTSP is enabled; Tapo over ONVIF has no two-way audio.
+- One phone is enough: the IP camera is the baby unit, so no second phone or tablet is needed in the nursery.
+- Privacy: video and sound go from the camera to the phone over the home Wi-Fi and never pass through Dimitec's servers. Sound and baby detection run on the phone; no audio or video frames are uploaded. The account stores settings and the camera list, and can be deleted in the app.
+- Limits: the phone and camera must be on the same Wi-Fi (no remote viewing from another city). Alerts are raised on the phone; if Android fully closes the app, alerts stop until it is reopened. Two-way talk and lullabies need a camera with a speaker. Some cameras need RTSP or ONVIF switched on first.
+- Safety: WhataBaby is a monitoring aid, not a safety or medical device, and never a substitute for adult supervision. Follow safe-sleep guidance.
+- Get it: https://play.google.com/store/apps/details?id=com.dimitec.whatababy
+- Support: support@dimitec.ca
+
+## Pages
+
+- [Home](https://whatababy.dimitec.ca/): features, supported brands, Plus, privacy and limits
+- [FAQ](https://whatababy.dimitec.ca/faq/): short answers to common questions
+- [WhataBaby vs Baby Monitor 3G, Bibino, Annie, Cloud Baby Monitor and tinyCam](https://whatababy.dimitec.ca/alternatives/)
+- [Camera setup guides by brand](https://guides.dimitec.ca/): how to turn on RTSP/ONVIF for each brand
+- [Privacy policy](https://whatababy.dimitec.ca/privacy.html)
+- [Terms of service](https://whatababy.dimitec.ca/terms.html)
+
+## Other languages
+
+FAQ and comparison pages are also available in German, French, Spanish, Italian, Dutch, Polish, Turkish, Japanese, Korean, Indonesian and Brazilian Portuguese:
+
+- de: [FAQ](https://whatababy.dimitec.ca/de/faq/) · [Comparison](https://whatababy.dimitec.ca/de/alternatives/) · [Setup guides](https://guides.dimitec.ca/de/)
+- fr: [FAQ](https://whatababy.dimitec.ca/fr/faq/) · [Comparison](https://whatababy.dimitec.ca/fr/alternatives/) · [Setup guides](https://guides.dimitec.ca/fr/)
+- es: [FAQ](https://whatababy.dimitec.ca/es/faq/) · [Comparison](https://whatababy.dimitec.ca/es/alternatives/) · [Setup guides](https://guides.dimitec.ca/es/)
+- it: [FAQ](https://whatababy.dimitec.ca/it/faq/) · [Comparison](https://whatababy.dimitec.ca/it/alternatives/) · [Setup guides](https://guides.dimitec.ca/it/)
+- nl: [FAQ](https://whatababy.dimitec.ca/nl/faq/) · [Comparison](https://whatababy.dimitec.ca/nl/alternatives/) · [Setup guides](https://guides.dimitec.ca/nl/)
+- pl: [FAQ](https://whatababy.dimitec.ca/pl/faq/) · [Comparison](https://whatababy.dimitec.ca/pl/alternatives/) · [Setup guides](https://guides.dimitec.ca/pl/)
+- tr: [FAQ](https://whatababy.dimitec.ca/tr/faq/) · [Comparison](https://whatababy.dimitec.ca/tr/alternatives/) · [Setup guides](https://guides.dimitec.ca/tr/)
+- ja: [FAQ](https://whatababy.dimitec.ca/ja/faq/) · [Comparison](https://whatababy.dimitec.ca/ja/alternatives/) · [Setup guides](https://guides.dimitec.ca/ja/)
+- ko: [FAQ](https://whatababy.dimitec.ca/ko/faq/) · [Comparison](https://whatababy.dimitec.ca/ko/alternatives/) · [Setup guides](https://guides.dimitec.ca/ko/)
+- id: [FAQ](https://whatababy.dimitec.ca/id/faq/) · [Comparison](https://whatababy.dimitec.ca/id/alternatives/) · [Setup guides](https://guides.dimitec.ca/id/)
+- pt-br: [FAQ](https://whatababy.dimitec.ca/pt-br/faq/) · [Comparison](https://whatababy.dimitec.ca/pt-br/alternatives/) · [Setup guides](https://guides.dimitec.ca/pt-br/)
