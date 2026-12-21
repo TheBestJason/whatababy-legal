@@ -19,6 +19,7 @@ Key facts:
 
 - [Home](https://whatababy.dimitec.ca/): features, supported brands, Plus, privacy and limits
 - [FAQ](https://whatababy.dimitec.ca/faq/): short answers to common questions
+- [Posters](https://whatababy.dimitec.ca/posters/): free-to-use posters in 22 country versions, three sizes, for press and social posts
 - [WhataBaby vs Baby Monitor 3G, Bibino, Annie, Cloud Baby Monitor and tinyCam](https://whatababy.dimitec.ca/alternatives/)
 - [Camera setup guides by brand](https://guides.dimitec.ca/): how to turn on RTSP/ONVIF for each brand
 - [Privacy policy](https://whatababy.dimitec.ca/privacy.html)
