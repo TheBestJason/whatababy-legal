@@ -5,6 +5,7 @@ const fs = require('fs'), path = require('path');
 const ROOT = path.join(__dirname, '..'), SITE = 'https://whatababy.dimitec.ca';
 const T = require('./faq-i18n.js');
 const SEO = require('./seo.js'); // page titles and descriptions
+const OLD = require('./old-device.js'); // adds the old phone or tablet question
 const LANGS = Object.keys(T);
 const hreflang = l => (l === 'pt-br' ? 'pt-BR' : l);
 const dir = l => (l === 'en' ? 'faq/' : `${l}/faq/`);
@@ -15,8 +16,10 @@ const redirect = home.match(/<script>\(function\(\)\{try\{var d=document[\s\S]*?
 const esc = s => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;');
 
 for (const l of LANGS) {
+  const o = OLD[l], gap = l === 'ja' ? '' : ' ';
+  T[l].qa.splice(2, 0, [o.q, [o.a, o.b, o.c].join(gap)]);
   const t = T[l], up = l === 'en' ? '../' : '../../', lh = l === 'en' ? '' : l + '/';
-  if (t.qa.length !== 13) throw new Error(`${l}: ${t.qa.length} questions`);
+  if (t.qa.length !== 14) throw new Error(`${l}: ${t.qa.length} questions`);
   const guides = `https://guides.dimitec.ca/${lh}`;
   const mail = '<a href="mailto:support@dimitec.ca">support@dimitec.ca</a>';
   const fill = s => s.replace(/\{G\}/g, `<a href="${guides}">`).replace(/\{\/G\}/g, '</a>')
