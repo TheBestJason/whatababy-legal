@@ -6,7 +6,7 @@ Who it is for: parents who already have an IP camera (Hikvision, Dahua, Reolink,
 
 Key facts:
 
-- Price: free, no ads. Live video and sound, two-way talk, lullabies and white noise, motion alerts with history, PTZ or pinch zoom, HD/SD toggle, night view and a dimmed screen are all free. Optional WhataBaby Plus subscription adds split screen, quad view (up to 4 cameras), photos, recording (video only, no sound), sound detection in decibels with a minimum duration, and baby/person detection. Prices are shown in local currency; cancel in Google Play.
+- Price: free, no ads. Live video and sound, two-way talk, lullabies and white noise, motion alerts with history, PTZ or pinch zoom, HD/SD toggle, night view and a dimmed screen are all free. Optional WhataBaby Plus subscription adds split screen, quad view (up to 4 cameras), photos, recording (video only, no sound), cry detection (tuned to the pitch of a baby's cry; other sounds may not alert), and baby/person detection. Prices are shown in local currency; cancel in Google Play.
 - Cameras: any camera with RTSP or ONVIF. Built-in settings for 41 brands, including Hikvision, Dahua, Reolink, Amcrest, Foscam, Annke, Lorex, Swann, Uniview, EZVIZ, Imou and TP-Link VIGI. Tapo, Wyze, Eufy and Aqara work only on some models or after RTSP is enabled; Tapo over ONVIF has no two-way audio.
 - One phone is enough: the IP camera is the baby unit, so no second phone or tablet is needed in the nursery.
 - Old devices: an old Android phone or tablet (Android 8.0 or later) can be the baby monitor screen. Plugged in with the app open, the screen stays on. The IP camera stays in the nursery; the phone or tablet is the screen, not the camera.
