@@ -7,7 +7,7 @@ lede: Every entry of the Settings screen, with its choices and what is set when 
 
 ![settings-right.jpg] Further down on both sides: the slider of Cry detection, how long alerts are kept, temperature and legal texts
 
-![settings-bottom.jpg] The end of the page: About, Sign Out and Factory Reset
+![settings-bottom.jpg] The end of the page: About, Sign Out and Reset to factory defaults
 
 ## left | Left half
 
