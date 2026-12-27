@@ -38,4 +38,10 @@ module.exports = {
   'pt-br': { h: 'Transforme seu celular ou tablet Android antigo em babá eletrônica', q: 'Posso usar um celular ou tablet Android antigo como babá eletrônica?',
     a: 'Deixe-o ao lado da sua cama ou na cozinha, ligue na tomada e abra o WhataBaby. Ele mostra a câmera do quarto do bebê, com som, e a tela fica ligada enquanto o app está aberto.',
     b: 'A câmera IP fica no quarto do bebê; o celular ou tablet é a sua tela.', c: 'É preciso ter Android 8.0 ou mais recente e o mesmo Wi-Fi da câmera.' },
+  zh: { h: '把旧安卓手机或平板变成婴儿监护屏', q: '旧安卓手机或平板可以当婴儿监护器用吗？',
+    a: '把它立在床边或厨房里，接上电源，打开WhataBaby。它会显示宝宝房摄像头的画面并播放声音，只要应用开着，屏幕就会一直亮着。',
+    b: 'IP摄像头留在宝宝房里，手机或平板是您的屏幕。', c: '需要安卓8.0或更高版本，并且与摄像头连接同一个Wi-Fi。' },
+  fa: { h: 'گوشی یا تبلت اندرویدی قدیمی را به صفحهٔ مانیتور کودک تبدیل کنید', q: 'می‌توانم از گوشی یا تبلت اندرویدی قدیمی به‌عنوان مانیتور کودک استفاده کنم؟',
+    a: 'آن را کنار تخت خود یا در آشپزخانه بگذارید، به برق وصل کنید و WhataBaby را باز کنید. دوربین اتاق کودک را با صدا نشان می‌دهد و تا وقتی برنامه باز است صفحه روشن می‌ماند.',
+    b: 'دوربین IP در اتاق کودک می‌ماند؛ گوشی یا تبلت صفحه‌نمایش شماست.', c: 'به اندروید 8.0 یا بالاتر و همان وای‌فای دوربین نیاز دارد.' },
 };

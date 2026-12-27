@@ -61,4 +61,14 @@ module.exports = {
     faq: ['WhataBaby: perguntas sobre a babá eletrônica', 'Respostas sobre o WhataBaby, o app grátis de babá eletrônica para câmeras IP RTSP e ONVIF: câmeras compatíveis, preço, privacidade, alertas e limites.'],
     alt: ['WhataBaby ou Baby Monitor 3G, Bibino e Annie?', 'Comparativo de apps de babá eletrônica: o WhataBaby usa a câmera IP que você já tem. Grátis, sem anúncios e sem segundo celular no quarto.'],
   },
+  zh: {
+    home: ['WhataBaby：用现有IP摄像头做宝宝监控', '把您已有的RTSP或ONVIF摄像头变成安卓上的视频婴儿监护器：实时画面、双向对讲、摇篮曲和移动侦测提醒。免费，无广告。'],
+    faq: ['WhataBaby常见问题：IP摄像头变婴儿监护器', '关于WhataBaby的解答：这款免费安卓应用把RTSP和ONVIF摄像头变成婴儿监护器。支持哪些摄像头、价格、隐私、提醒、设置和局限。'],
+    alt: ['WhataBaby与Baby Monitor 3G、Bibino、Annie对比', '婴儿监护应用对比：WhataBaby使用您已有的IP摄像头，免费，无广告，宝宝房里不用再放一部手机，视频只留在您的Wi-Fi里。'],
+  },
+  fa: {
+    home: ['دوربین IP شما به‌عنوان مانیتور کودک: WhataBaby', 'دوربین RTSP یا ONVIF خود را در اندروید به مانیتور تصویری کودک تبدیل کنید: ویدئوی زنده، مکالمهٔ دوطرفه، لالایی و هشدار حرکت. رایگان، بدون تبلیغات.'],
+    faq: ['پرسش‌های متداول WhataBaby: دوربین IP و مانیتور کودک', 'پاسخ‌هایی دربارهٔ WhataBaby، برنامهٔ رایگان مانیتور کودک برای دوربین‌های RTSP و ONVIF: دوربین‌های سازگار، قیمت، حریم خصوصی، هشدارها و محدودیت‌ها.'],
+    alt: ['مقایسهٔ WhataBaby با Baby Monitor 3G، Bibino و Annie', 'مقایسهٔ برنامه‌های مانیتور کودک: WhataBaby از دوربین IP خودتان استفاده می‌کند. رایگان، بدون تبلیغات و بدون گوشی دوم در اتاق کودک.'],
+  },
 };

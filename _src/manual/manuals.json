@@ -1,0 +1,8 @@
+{
+ "site": "https://whatababy.dimitec.ca",
+ "brand": "WhataBaby",
+ "guides": "https://guides.dimitec.ca/",
+ "manuals": [
+  { "id": "app", "path": "manual/", "img": "img/manual/", "app": "WhataBaby", "os": "Android 8.0 or later", "date": "2026-12-26" }
+ ]
+}

@@ -5,8 +5,9 @@ const ROOT = path.join(__dirname, '..'), SITE = 'https://whatababy.dimitec.ca';
 const A = require('./alt-i18n.js'), F = require('./faq-i18n.js');
 const SEO = require('./seo.js'); // page titles and descriptions
 const LANGS = Object.keys(A);
-const hreflang = l => (l === 'pt-br' ? 'pt-BR' : l);
-const locale = l => (l === 'en' ? 'en-US' : hreflang(l));
+const hreflang = l => ({ 'pt-br': 'pt-BR', zh: 'zh-Hans' }[l] || l);
+const locale = l => ({ en: 'en-US', zh: 'zh-CN', fa: 'fa-IR-u-ca-gregory-nu-latn' }[l] || hreflang(l));
+const RTL = require('./rtl.js'), dirAttr = l => (l === 'fa' ? ' dir="rtl"' : ''), finish = (l, h) => (l === 'fa' ? RTL(h) : h);
 const dir = l => (l === 'en' ? 'alternatives/' : `${l}/alternatives/`);
 const url = l => `${SITE}/${dir(l)}`;
 const home = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
@@ -44,7 +45,7 @@ for (const l of LANGS) {
   const alts = LANGS.map(x => `<link rel="alternate" hreflang="${hreflang(x)}" href="${url(x)}">`).join('\n') + `\n<link rel="alternate" hreflang="x-default" href="${url('en')}">`;
   const menu = `<details class="lang-menu"><summary aria-label="Language">🌐 ${f.name}</summary><ul>` + LANGS.map(x =>
     `<li><a href="${up}${dir(x)}" hreflang="${hreflang(x)}" lang="${hreflang(x)}" data-lang="${x}"${x === l ? ' aria-current="true"' : ''}>${F[x].name}</a></li>`).join('') + '</ul></details>';
-  const li = ([b, t]) => `<li><strong>${b}</strong> ${t}</li>`;
+  const li = ([b, t]) => `<li><strong>${b}</strong>${l === 'zh' ? '' : ' '}${t}</li>`;
   const ld = { '@context': 'https://schema.org', '@graph': [
     { '@type': 'WebPage', '@id': url(l), url: url(l), name: a.h1.replace(/<[^>]+>/g, ''), description: SEO[l].alt[1], inLanguage: hreflang(l),
       about: { '@type': 'MobileApplication', name: 'WhataBaby', operatingSystem: 'Android 8.0+', url: `${SITE}/${lh}`, installUrl: 'https://play.google.com/store/apps/details?id=com.dimitec.whatababy' },
@@ -53,7 +54,7 @@ for (const l of LANGS) {
       { '@type': 'ListItem', position: 1, name: 'WhataBaby', item: `${SITE}/${lh}` },
       { '@type': 'ListItem', position: 2, name: f.cmp || SEO[l].alt[0], item: url(l) }] }] };
   const html = `<!DOCTYPE html>
-<html lang="${hreflang(l)}"><head><meta charset="utf-8">
+<html lang="${hreflang(l)}"${dirAttr(l)}><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(SEO[l].alt[0])}</title>
 <meta name="description" content="${esc(SEO[l].alt[1])}">
@@ -70,7 +71,7 @@ ${redirect}
 <script type="application/ld+json">${JSON.stringify(ld)}</script>
 <style>.wrapx{overflow-x:auto;margin:1rem 0 1.5rem}
 table.cmp{border-collapse:collapse;min-width:52rem;font-size:.9rem}
-table.cmp th,table.cmp td{border:1px solid var(--line);padding:.5rem .6rem;text-align:left;vertical-align:top;width:auto}
+table.cmp th,table.cmp td{border:1px solid var(--line);padding:.5rem .6rem;text-align:start;vertical-align:top;width:auto}
 table.cmp thead th{background:var(--soft);color:var(--fg)}table.cmp tbody th{color:var(--muted)}
 table.cmp td:nth-child(2),table.cmp thead th:nth-child(2){background:var(--soft)}</style>
 </head><body>
@@ -119,6 +120,6 @@ ${a.know.map(li).join('\n')}
 </body></html>
 `;
   fs.mkdirSync(path.join(ROOT, dir(l)), { recursive: true });
-  fs.writeFileSync(path.join(ROOT, dir(l), 'index.html'), html);
+  fs.writeFileSync(path.join(ROOT, dir(l), 'index.html'), finish(l, html));
 }
 console.log('built', LANGS.length, 'comparison pages');

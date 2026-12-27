@@ -3,7 +3,7 @@ const fs = require('fs'), path = require('path');
 const ROOT = process.argv[2];
 const F = require(path.join(ROOT, '_src/faq-i18n.js'));
 const SITE = 'https://whatababy.dimitec.ca';
-const hreflang = l => (l === 'pt-br' ? 'pt-BR' : l);
+const hreflang = l => ({ 'pt-br': 'pt-BR', zh: 'zh-Hans' }[l] || l);
 for (const l of Object.keys(F)) {
   const file = path.join(ROOT, l === 'en' ? 'index.html' : `${l}/index.html`);
   let h = fs.readFileSync(file, 'utf8');
