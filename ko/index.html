@@ -39,10 +39,13 @@ var L=navigator.languages||[navigator.language||""];
 for(var i=0;i<L.length;i++){var t=(L[i]||"").toLowerCase(),b=t.split("-")[0];if(b==="en")return;if(b==="pt"){go("pt-br");return}if(b==="zh")b="zh-hans";if(alt[b]){go(b);return}}
 }catch(e){}})();</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"MobileApplication","name":"WhataBaby: Video Baby Monitor","alternateName":"WhataBaby","operatingSystem":"Android 8.0+","applicationCategory":"LifestyleApplication","applicationSubCategory":"Baby monitor","inLanguage":"ko","description":"WhataBaby는 이미 가지고 있는 RTSP 또는 ONVIF 카메라를 Android 휴대폰 속 비디오 베이비 모니터로 바꿔 줍니다. 실시간 영상과 소리, 양방향 대화, 자장가, 움직임 알림을 광고 없이 무료로 이용하세요.","url":"https://whatababy.dimitec.ca/ko/","image":"https://whatababy.dimitec.ca/img/feature.jpg","installUrl":"https://play.google.com/store/apps/details?id=com.dimitec.whatababy","downloadUrl":"https://play.google.com/store/apps/details?id=com.dimitec.whatababy","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Dimitec Technologies Inc.","url":"https://www.dimitec.ca/","email":"support@dimitec.ca"}}</script>
+<meta name="theme-color" content="#0e3a35">
+<link rel="stylesheet" href="/dusk.css">
 </head>
-<body>
+<body class="is-baby">
 
-<div class="top"><div class="wrap">
+<div class="dusk front">
+<!--top--><div class="top"><div class="wrap">
   <a class="brand" href="./"><img src="../img/icon.png" alt="">WhataBaby</a>
   <nav aria-label="사이트">
     <a href="#features">기능</a>
@@ -52,10 +55,8 @@ for(var i=0;i<L.length;i++){var t=(L[i]||"").toLowerCase(),b=t.split("-")[0];if(
     <a href="https://www.dimitec.ca/press">보도 자료</a>
     <details class="lang-menu"><summary aria-label="Language">🌐 한국어</summary><ul><li><a href="../" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="../de/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="../fr/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="../es/" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="../it/" hreflang="it" lang="it" data-lang="it">Italiano</a></li><li><a href="../nl/" hreflang="nl" lang="nl" data-lang="nl">Nederlands</a></li><li><a href="../pl/" hreflang="pl" lang="pl" data-lang="pl">Polski</a></li><li><a href="../tr/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li><li><a href="../ja/" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li><li><a href="./" hreflang="ko" lang="ko" data-lang="ko" aria-current="true">한국어</a></li><li><a href="../id/" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li><li><a href="../pt-br/" hreflang="pt-BR" lang="pt-BR" data-lang="pt-br">Português (Brasil)</a></li><li><a href="../zh/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh">简体中文</a></li><li><a href="../fa/" hreflang="fa" lang="fa" data-lang="fa">فارسی</a></li></ul></details>
   </nav>
-</div></div>
-
-<main>
-<div class="hero"><div class="wrap">
+</div></div><!--/top-->
+<!--title--><div class="hero"><div class="wrap">
   <div>
     <p class="eyebrow">WhataBaby · Android용</p>
     <h1>이미 가지고 있는 카메라를 베이비 모니터로.</h1>
@@ -71,7 +72,11 @@ for(var i=0;i<L.length;i++){var t=(L[i]||"").toLowerCase(),b=t.split("-")[0];if(
     <img src="../img/quad.jpg" width="1200" height="600" alt="Android 휴대폰에서 카메라 화면 4개를 보여 주는 WhataBaby">
     <figcaption>앱 화면. 카메라 화면 속 사진은 설명을 위한 스톡 사진입니다.</figcaption>
   </figure>
-</div></div>
+</div></div><!--/title-->
+</div><!--/dusk-->
+
+<main>
+<!--title was here-->
 
 <section id="old-device"><div class="wrap narrow">
   <h2>오래된 Android 휴대폰이나 태블릿을 베이비 모니터로</h2>
