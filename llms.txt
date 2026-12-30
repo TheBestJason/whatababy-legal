@@ -12,6 +12,7 @@ Key facts:
 - Old devices: an old Android phone or tablet (Android 8.0 or later) can be the baby monitor screen. Plugged in with the app open, the screen stays on. The IP camera stays in the nursery; the phone or tablet is the screen, not the camera.
 - Privacy: video and sound go from the camera to the phone over the home Wi-Fi and never pass through Dimitec's servers. Sound and baby detection run on the phone; no audio or video frames are uploaded. The account stores settings and the camera list, and can be deleted in the app.
 - Limits: the phone and camera must be on the same Wi-Fi (no remote viewing from another city). Alerts are raised on the phone; if Android fully closes the app, alerts stop until it is reopened. Two-way talk and lullabies need a camera with a speaker. Some cameras need RTSP or ONVIF switched on first.
+- Languages: the app is available in 14 languages (English, German, French, Spanish, Italian, Dutch, Polish, Turkish, Japanese, Korean, Indonesian, Brazilian Portuguese, Simplified Chinese, Persian). It follows the phone, or the language is chosen under Settings > Language.
 - Safety: WhataBaby is a monitoring aid, not a safety or medical device, and never a substitute for adult supervision. Follow safe-sleep guidance.
 - Get it: https://play.google.com/store/apps/details?id=com.dimitec.whatababy
 - Support: support@dimitec.ca

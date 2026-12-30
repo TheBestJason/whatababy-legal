@@ -10,7 +10,7 @@ part.5: Alerts
 part.6: Account and settings
 part.7: Help
 
-This manual describes version 0.9.16. The app's own texts are in English. Button names in this manual are written exactly as you see them on the screen.
+This manual describes version 0.9.16. Since version 0.9.23 the app speaks 14 languages. This manual uses the English names of buttons and settings, and the pictures show the app in English. To see the same names on your screen, choose **English** under **Settings**, **Language**.
 
 Functions marked {P} are part of WhataBaby Plus. All others work without it.
 
